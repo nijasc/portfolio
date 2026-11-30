@@ -10,6 +10,7 @@
     import Values from '#lib/components/home/Values.svelte';
     import Feedback from '#lib/components/home/Feedback.svelte';
     import Discussion from '#lib/components/home/Discussion.svelte';
+    import Inspo from "#lib/components/Inspo.svelte";
 </script>
 
 <Hero />
@@ -23,3 +24,4 @@
 <Blog />
 <Feedback />
 <Contact />
+<Inspo />

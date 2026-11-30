@@ -46,6 +46,7 @@ svelte {
         //httpsPort = 8081
     }
     libraries {
+        fonts("Space Grotesk")
         tailwind {
             typography()
         }

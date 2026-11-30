@@ -2,11 +2,12 @@
 // See https://nijasc.github.io/ktor-svelte/features/frontend-libraries
 import type { Handle } from '@sveltejs/kit/hooks';
 import { defaultLocale, getLocale, locales } from './i18n.js';
+import font0 from '@fontsource-variable/space-grotesk/files/space-grotesk-latin-wght-normal.woff2?url';
 
 export const ktorSvelteHandle: Handle = ({ event, resolve }) => {
     globalThis.__ktorSvelteLocale = defaultLocale;
     return resolve(event, {
         transformPageChunk: ({ html }) =>
-            html.replace(/<html[^>]*>/, () => `<html lang="${getLocale()}" data-theme="shadcn-light">`).replace('</head>', () => `<script>var t=document.cookie.match(/(?:^|; )ktor_svelte_theme=([^;]+)/);if(t)document.documentElement.dataset.theme=t[1];var l=document.cookie.match(/(?:^|; )ktor_svelte_locale=([^;]+)/);if(l)document.documentElement.lang=l[1];</script></head>`)
+            html.replace(/<html[^>]*>/, () => `<html lang="${getLocale()}" data-theme="shadcn-light">`).replace('</head>', () => `<link rel="preload" as="font" type="font/woff2" href="${font0}" crossorigin><script>var t=document.cookie.match(/(?:^|; )ktor_svelte_theme=([^;]+)/);if(t)document.documentElement.dataset.theme=t[1];var l=document.cookie.match(/(?:^|; )ktor_svelte_locale=([^;]+)/);if(l)document.documentElement.lang=l[1];</script></head>`)
     });
 };

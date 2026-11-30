@@ -2,6 +2,10 @@
 /* See https://nijasc.github.io/ktor-svelte/features/styling */
 @import 'tailwindcss';
 @plugin '@tailwindcss/typography';
+@import '@fontsource-variable/space-grotesk/wght.css';
+@theme {
+    --font-sans: 'Space Grotesk Variable', ui-sans-serif, system-ui, sans-serif;
+}
 @plugin 'daisyui' {
     themes: winter, forest;
 }
