@@ -6,7 +6,6 @@ export type LucideIconName =
     | 'AArrowDown'
     | 'AArrowUp'
     | 'ALargeSmall'
-    | 'Accessibility'
     | 'Activity'
     | 'Ad'
     | 'AirVent'
@@ -52,8 +51,10 @@ export type LucideIconName =
     | 'AppWindowMac'
     | 'AppWindowMacMinus'
     | 'AppWindowMacPlus'
+    | 'AppWindowMacX'
     | 'AppWindowMinus'
     | 'AppWindowPlus'
+    | 'AppWindowX'
     | 'Apple'
     | 'Archive'
     | 'ArchiveArrowDown'
@@ -148,6 +149,7 @@ export type LucideIconName =
     | 'BadgeTurkishLira'
     | 'BadgeX'
     | 'BaggageClaim'
+    | 'Balcony'
     | 'BallWave'
     | 'Balloon'
     | 'Ban'
@@ -161,7 +163,9 @@ export type LucideIconName =
     | 'BanknoteX'
     | 'Barcode'
     | 'Barrel'
+    | 'Baseball'
     | 'Baseline'
+    | 'Basketball'
     | 'Bath'
     | 'Battery'
     | 'BatteryCharging'
@@ -170,6 +174,7 @@ export type LucideIconName =
     | 'BatteryLow'
     | 'BatteryMedium'
     | 'BatteryPlus'
+    | 'BeachBall'
     | 'Beaker'
     | 'Bean'
     | 'BeanOff'
@@ -194,7 +199,6 @@ export type LucideIconName =
     | 'BetweenVerticalEnd'
     | 'BetweenVerticalStart'
     | 'BicepsFlexed'
-    | 'Bike'
     | 'Binary'
     | 'Binoculars'
     | 'Biohazard'
@@ -256,11 +260,14 @@ export type LucideIconName =
     | 'BottleWine'
     | 'BowArrow'
     | 'BowlChopsticks'
+    | 'Bowling'
     | 'Box'
     | 'BoxDashed'
     | 'Boxes'
     | 'BoxesLinked'
+    | 'BoxingGlove'
     | 'Braces'
+    | 'BracesSigma'
     | 'Brackets'
     | 'Brain'
     | 'BrainCircuit'
@@ -406,6 +413,7 @@ export type LucideIconName =
     | 'ChevronUp'
     | 'ChevronsDown'
     | 'ChevronsDownUp'
+    | 'ChevronsDownUpOffset'
     | 'ChevronsFromAxisDashedHorizontal'
     | 'ChevronsFromAxisDashedVertical'
     | 'ChevronsFromAxisHorizontal'
@@ -415,6 +423,7 @@ export type LucideIconName =
     | 'ChevronsLeftRightEllipsis'
     | 'ChevronsRight'
     | 'ChevronsRightLeft'
+    | 'ChevronsRightLeftOffset'
     | 'ChevronsToAxisDashedHorizontal'
     | 'ChevronsToAxisDashedVertical'
     | 'ChevronsToAxisHorizontal'
@@ -488,6 +497,7 @@ export type LucideIconName =
     | 'CircleLetterX'
     | 'CircleLetterY'
     | 'CircleLetterZ'
+    | 'CircleList'
     | 'CircleMinus'
     | 'CircleOff'
     | 'CirclePause'
@@ -666,6 +676,7 @@ export type LucideIconName =
     | 'Disc2'
     | 'Disc3'
     | 'DiscAlbum'
+    | 'DisplayPort'
     | 'Divide'
     | 'Dna'
     | 'DnaOff'
@@ -857,6 +868,8 @@ export type LucideIconName =
     | 'FolderUsers'
     | 'FolderX'
     | 'Folders'
+    | 'Football'
+    | 'FootballHelmet'
     | 'Footprints'
     | 'Forklift'
     | 'Form'
@@ -915,6 +928,7 @@ export type LucideIconName =
     | 'GlobePlus'
     | 'GlobeX'
     | 'Goal'
+    | 'GolfBall'
     | 'Gpu'
     | 'GraduationCap'
     | 'Grape'
@@ -1003,6 +1017,7 @@ export type LucideIconName =
     | 'Houses'
     | 'IceCreamBowl'
     | 'IceCreamCone'
+    | 'IceSkate'
     | 'IdCard'
     | 'IdCardLanyard'
     | 'Image'
@@ -1121,8 +1136,12 @@ export type LucideIconName =
     | 'LineSquiggle'
     | 'LineStyle'
     | 'Link'
-    | 'Link2'
-    | 'Link2Off'
+    | 'LinkBroken'
+    | 'LinkHorizontal'
+    | 'LinkHorizontalBroken'
+    | 'LinkHorizontalOff'
+    | 'LinkInterlocked'
+    | 'LinkOff'
     | 'List'
     | 'ListCheck'
     | 'ListChecks'
@@ -1176,6 +1195,7 @@ export type LucideIconName =
     | 'MailPlus'
     | 'MailQuestionMark'
     | 'MailSearch'
+    | 'MailSend'
     | 'MailX'
     | 'Mailbox'
     | 'Mails'
@@ -1408,7 +1428,20 @@ export type LucideIconName =
     | 'Pentagon'
     | 'Percent'
     | 'PerfumeBottle'
-    | 'PersonStanding'
+    | 'Person'
+    | 'PersonArmsSpread'
+    | 'PersonCycling'
+    | 'PersonEllipse'
+    | 'PersonHeight'
+    | 'PersonRunning'
+    | 'PersonSitting'
+    | 'PersonSwimming'
+    | 'PersonWalking'
+    | 'PersonWalkingCane'
+    | 'PersonWalkingStick'
+    | 'PersonWheelchair'
+    | 'PersonWheelchairMobility'
+    | 'PersonsHoldingHands'
     | 'Phi'
     | 'PhilippinePeso'
     | 'Phone'
@@ -1591,6 +1624,7 @@ export type LucideIconName =
     | 'SearchCode'
     | 'SearchExclamationPoint'
     | 'SearchSlash'
+    | 'SearchSparkles'
     | 'SearchX'
     | 'Section'
     | 'Send'
@@ -1646,6 +1680,7 @@ export type LucideIconName =
     | 'Shrink'
     | 'Shrub'
     | 'Shuffle'
+    | 'Shuttlecock'
     | 'Sigma'
     | 'Signal'
     | 'SignalHigh'
@@ -1783,6 +1818,7 @@ export type LucideIconName =
     | 'SquareLetterY'
     | 'SquareLetterZ'
     | 'SquareLibrary'
+    | 'SquareList'
     | 'SquareMenu'
     | 'SquareMinus'
     | 'SquareMousePointer'
@@ -1817,6 +1853,15 @@ export type LucideIconName =
     | 'SquareStop'
     | 'SquareTerminal'
     | 'SquareText'
+    | 'SquareTextAlignBottomCenter'
+    | 'SquareTextAlignBottomLeft'
+    | 'SquareTextAlignBottomRight'
+    | 'SquareTextAlignMiddleCenter'
+    | 'SquareTextAlignMiddleLeft'
+    | 'SquareTextAlignMiddleRight'
+    | 'SquareTextAlignTopCenter'
+    | 'SquareTextAlignTopLeft'
+    | 'SquareTextAlignTopRight'
     | 'SquareUser'
     | 'SquareUserRound'
     | 'SquareX'
@@ -1827,6 +1872,8 @@ export type LucideIconName =
     | 'Squircle'
     | 'SquircleDashed'
     | 'Squirrel'
+    | 'StairsArrowDownLeft'
+    | 'StairsArrowUpRight'
     | 'Stamp'
     | 'Star'
     | 'StarCheck'
@@ -1883,6 +1930,7 @@ export type LucideIconName =
     | 'TableOfContents'
     | 'TableProperties'
     | 'TableRowsSplit'
+    | 'TableTennis'
     | 'Tablet'
     | 'TabletSmartphone'
     | 'Tablets'
@@ -1898,6 +1946,7 @@ export type LucideIconName =
     | 'Tangent'
     | 'Target'
     | 'Telescope'
+    | 'TennisBall'
     | 'Tent'
     | 'TentTree'
     | 'Terminal'
@@ -1996,8 +2045,6 @@ export type LucideIconName =
     | 'UndoDot'
     | 'Ungroup'
     | 'University'
-    | 'Unlink'
-    | 'Unlink2'
     | 'Unplug'
     | 'Upload'
     | 'Usb'
@@ -2131,7 +2178,6 @@ export const icons: Partial<Record<LucideIconName, () => Promise<{ default: Comp
     AArrowDown: () => import('@lucide/svelte/icons/a-arrow-down'),
     AArrowUp: () => import('@lucide/svelte/icons/a-arrow-up'),
     ALargeSmall: () => import('@lucide/svelte/icons/a-large-small'),
-    Accessibility: () => import('@lucide/svelte/icons/accessibility'),
     Activity: () => import('@lucide/svelte/icons/activity'),
     Ad: () => import('@lucide/svelte/icons/ad'),
     AirVent: () => import('@lucide/svelte/icons/air-vent'),
@@ -2177,8 +2223,10 @@ export const icons: Partial<Record<LucideIconName, () => Promise<{ default: Comp
     AppWindowMac: () => import('@lucide/svelte/icons/app-window-mac'),
     AppWindowMacMinus: () => import('@lucide/svelte/icons/app-window-mac-minus'),
     AppWindowMacPlus: () => import('@lucide/svelte/icons/app-window-mac-plus'),
+    AppWindowMacX: () => import('@lucide/svelte/icons/app-window-mac-x'),
     AppWindowMinus: () => import('@lucide/svelte/icons/app-window-minus'),
     AppWindowPlus: () => import('@lucide/svelte/icons/app-window-plus'),
+    AppWindowX: () => import('@lucide/svelte/icons/app-window-x'),
     Apple: () => import('@lucide/svelte/icons/apple'),
     Archive: () => import('@lucide/svelte/icons/archive'),
     ArchiveArrowDown: () => import('@lucide/svelte/icons/archive-arrow-down'),
@@ -2273,6 +2321,7 @@ export const icons: Partial<Record<LucideIconName, () => Promise<{ default: Comp
     BadgeTurkishLira: () => import('@lucide/svelte/icons/badge-turkish-lira'),
     BadgeX: () => import('@lucide/svelte/icons/badge-x'),
     BaggageClaim: () => import('@lucide/svelte/icons/baggage-claim'),
+    Balcony: () => import('@lucide/svelte/icons/balcony'),
     BallWave: () => import('@lucide/svelte/icons/ball-wave'),
     Balloon: () => import('@lucide/svelte/icons/balloon'),
     Ban: () => import('@lucide/svelte/icons/ban'),
@@ -2286,7 +2335,9 @@ export const icons: Partial<Record<LucideIconName, () => Promise<{ default: Comp
     BanknoteX: () => import('@lucide/svelte/icons/banknote-x'),
     Barcode: () => import('@lucide/svelte/icons/barcode'),
     Barrel: () => import('@lucide/svelte/icons/barrel'),
+    Baseball: () => import('@lucide/svelte/icons/baseball'),
     Baseline: () => import('@lucide/svelte/icons/baseline'),
+    Basketball: () => import('@lucide/svelte/icons/basketball'),
     Bath: () => import('@lucide/svelte/icons/bath'),
     Battery: () => import('@lucide/svelte/icons/battery'),
     BatteryCharging: () => import('@lucide/svelte/icons/battery-charging'),
@@ -2295,6 +2346,7 @@ export const icons: Partial<Record<LucideIconName, () => Promise<{ default: Comp
     BatteryLow: () => import('@lucide/svelte/icons/battery-low'),
     BatteryMedium: () => import('@lucide/svelte/icons/battery-medium'),
     BatteryPlus: () => import('@lucide/svelte/icons/battery-plus'),
+    BeachBall: () => import('@lucide/svelte/icons/beach-ball'),
     Beaker: () => import('@lucide/svelte/icons/beaker'),
     Bean: () => import('@lucide/svelte/icons/bean'),
     BeanOff: () => import('@lucide/svelte/icons/bean-off'),
@@ -2319,7 +2371,6 @@ export const icons: Partial<Record<LucideIconName, () => Promise<{ default: Comp
     BetweenVerticalEnd: () => import('@lucide/svelte/icons/between-vertical-end'),
     BetweenVerticalStart: () => import('@lucide/svelte/icons/between-vertical-start'),
     BicepsFlexed: () => import('@lucide/svelte/icons/biceps-flexed'),
-    Bike: () => import('@lucide/svelte/icons/bike'),
     Binary: () => import('@lucide/svelte/icons/binary'),
     Binoculars: () => import('@lucide/svelte/icons/binoculars'),
     Biohazard: () => import('@lucide/svelte/icons/biohazard'),
@@ -2381,11 +2432,14 @@ export const icons: Partial<Record<LucideIconName, () => Promise<{ default: Comp
     BottleWine: () => import('@lucide/svelte/icons/bottle-wine'),
     BowArrow: () => import('@lucide/svelte/icons/bow-arrow'),
     BowlChopsticks: () => import('@lucide/svelte/icons/bowl-chopsticks'),
+    Bowling: () => import('@lucide/svelte/icons/bowling'),
     Box: () => import('@lucide/svelte/icons/box'),
     BoxDashed: () => import('@lucide/svelte/icons/box-dashed'),
     Boxes: () => import('@lucide/svelte/icons/boxes'),
     BoxesLinked: () => import('@lucide/svelte/icons/boxes-linked'),
+    BoxingGlove: () => import('@lucide/svelte/icons/boxing-glove'),
     Braces: () => import('@lucide/svelte/icons/braces'),
+    BracesSigma: () => import('@lucide/svelte/icons/braces-sigma'),
     Brackets: () => import('@lucide/svelte/icons/brackets'),
     Brain: () => import('@lucide/svelte/icons/brain'),
     BrainCircuit: () => import('@lucide/svelte/icons/brain-circuit'),
@@ -2531,6 +2585,7 @@ export const icons: Partial<Record<LucideIconName, () => Promise<{ default: Comp
     ChevronUp: () => import('@lucide/svelte/icons/chevron-up'),
     ChevronsDown: () => import('@lucide/svelte/icons/chevrons-down'),
     ChevronsDownUp: () => import('@lucide/svelte/icons/chevrons-down-up'),
+    ChevronsDownUpOffset: () => import('@lucide/svelte/icons/chevrons-down-up-offset'),
     ChevronsFromAxisDashedHorizontal: () => import('@lucide/svelte/icons/chevrons-from-axis-dashed-horizontal'),
     ChevronsFromAxisDashedVertical: () => import('@lucide/svelte/icons/chevrons-from-axis-dashed-vertical'),
     ChevronsFromAxisHorizontal: () => import('@lucide/svelte/icons/chevrons-from-axis-horizontal'),
@@ -2540,6 +2595,7 @@ export const icons: Partial<Record<LucideIconName, () => Promise<{ default: Comp
     ChevronsLeftRightEllipsis: () => import('@lucide/svelte/icons/chevrons-left-right-ellipsis'),
     ChevronsRight: () => import('@lucide/svelte/icons/chevrons-right'),
     ChevronsRightLeft: () => import('@lucide/svelte/icons/chevrons-right-left'),
+    ChevronsRightLeftOffset: () => import('@lucide/svelte/icons/chevrons-right-left-offset'),
     ChevronsToAxisDashedHorizontal: () => import('@lucide/svelte/icons/chevrons-to-axis-dashed-horizontal'),
     ChevronsToAxisDashedVertical: () => import('@lucide/svelte/icons/chevrons-to-axis-dashed-vertical'),
     ChevronsToAxisHorizontal: () => import('@lucide/svelte/icons/chevrons-to-axis-horizontal'),
@@ -2613,6 +2669,7 @@ export const icons: Partial<Record<LucideIconName, () => Promise<{ default: Comp
     CircleLetterX: () => import('@lucide/svelte/icons/circle-letter-x'),
     CircleLetterY: () => import('@lucide/svelte/icons/circle-letter-y'),
     CircleLetterZ: () => import('@lucide/svelte/icons/circle-letter-z'),
+    CircleList: () => import('@lucide/svelte/icons/circle-list'),
     CircleMinus: () => import('@lucide/svelte/icons/circle-minus'),
     CircleOff: () => import('@lucide/svelte/icons/circle-off'),
     CirclePause: () => import('@lucide/svelte/icons/circle-pause'),
@@ -2791,6 +2848,7 @@ export const icons: Partial<Record<LucideIconName, () => Promise<{ default: Comp
     Disc2: () => import('@lucide/svelte/icons/disc-2'),
     Disc3: () => import('@lucide/svelte/icons/disc-3'),
     DiscAlbum: () => import('@lucide/svelte/icons/disc-album'),
+    DisplayPort: () => import('@lucide/svelte/icons/display-port'),
     Divide: () => import('@lucide/svelte/icons/divide'),
     Dna: () => import('@lucide/svelte/icons/dna'),
     DnaOff: () => import('@lucide/svelte/icons/dna-off'),
@@ -2982,6 +3040,8 @@ export const icons: Partial<Record<LucideIconName, () => Promise<{ default: Comp
     FolderUsers: () => import('@lucide/svelte/icons/folder-users'),
     FolderX: () => import('@lucide/svelte/icons/folder-x'),
     Folders: () => import('@lucide/svelte/icons/folders'),
+    Football: () => import('@lucide/svelte/icons/football'),
+    FootballHelmet: () => import('@lucide/svelte/icons/football-helmet'),
     Footprints: () => import('@lucide/svelte/icons/footprints'),
     Forklift: () => import('@lucide/svelte/icons/forklift'),
     Form: () => import('@lucide/svelte/icons/form'),
@@ -3040,6 +3100,7 @@ export const icons: Partial<Record<LucideIconName, () => Promise<{ default: Comp
     GlobePlus: () => import('@lucide/svelte/icons/globe-plus'),
     GlobeX: () => import('@lucide/svelte/icons/globe-x'),
     Goal: () => import('@lucide/svelte/icons/goal'),
+    GolfBall: () => import('@lucide/svelte/icons/golf-ball'),
     Gpu: () => import('@lucide/svelte/icons/gpu'),
     GraduationCap: () => import('@lucide/svelte/icons/graduation-cap'),
     Grape: () => import('@lucide/svelte/icons/grape'),
@@ -3128,6 +3189,7 @@ export const icons: Partial<Record<LucideIconName, () => Promise<{ default: Comp
     Houses: () => import('@lucide/svelte/icons/houses'),
     IceCreamBowl: () => import('@lucide/svelte/icons/ice-cream-bowl'),
     IceCreamCone: () => import('@lucide/svelte/icons/ice-cream-cone'),
+    IceSkate: () => import('@lucide/svelte/icons/ice-skate'),
     IdCard: () => import('@lucide/svelte/icons/id-card'),
     IdCardLanyard: () => import('@lucide/svelte/icons/id-card-lanyard'),
     Image: () => import('@lucide/svelte/icons/image'),
@@ -3246,8 +3308,12 @@ export const icons: Partial<Record<LucideIconName, () => Promise<{ default: Comp
     LineSquiggle: () => import('@lucide/svelte/icons/line-squiggle'),
     LineStyle: () => import('@lucide/svelte/icons/line-style'),
     Link: () => import('@lucide/svelte/icons/link'),
-    Link2: () => import('@lucide/svelte/icons/link-2'),
-    Link2Off: () => import('@lucide/svelte/icons/link-2-off'),
+    LinkBroken: () => import('@lucide/svelte/icons/link-broken'),
+    LinkHorizontal: () => import('@lucide/svelte/icons/link-horizontal'),
+    LinkHorizontalBroken: () => import('@lucide/svelte/icons/link-horizontal-broken'),
+    LinkHorizontalOff: () => import('@lucide/svelte/icons/link-horizontal-off'),
+    LinkInterlocked: () => import('@lucide/svelte/icons/link-interlocked'),
+    LinkOff: () => import('@lucide/svelte/icons/link-off'),
     List: () => import('@lucide/svelte/icons/list'),
     ListCheck: () => import('@lucide/svelte/icons/list-check'),
     ListChecks: () => import('@lucide/svelte/icons/list-checks'),
@@ -3301,6 +3367,7 @@ export const icons: Partial<Record<LucideIconName, () => Promise<{ default: Comp
     MailPlus: () => import('@lucide/svelte/icons/mail-plus'),
     MailQuestionMark: () => import('@lucide/svelte/icons/mail-question-mark'),
     MailSearch: () => import('@lucide/svelte/icons/mail-search'),
+    MailSend: () => import('@lucide/svelte/icons/mail-send'),
     MailX: () => import('@lucide/svelte/icons/mail-x'),
     Mailbox: () => import('@lucide/svelte/icons/mailbox'),
     Mails: () => import('@lucide/svelte/icons/mails'),
@@ -3533,7 +3600,20 @@ export const icons: Partial<Record<LucideIconName, () => Promise<{ default: Comp
     Pentagon: () => import('@lucide/svelte/icons/pentagon'),
     Percent: () => import('@lucide/svelte/icons/percent'),
     PerfumeBottle: () => import('@lucide/svelte/icons/perfume-bottle'),
-    PersonStanding: () => import('@lucide/svelte/icons/person-standing'),
+    Person: () => import('@lucide/svelte/icons/person'),
+    PersonArmsSpread: () => import('@lucide/svelte/icons/person-arms-spread'),
+    PersonCycling: () => import('@lucide/svelte/icons/person-cycling'),
+    PersonEllipse: () => import('@lucide/svelte/icons/person-ellipse'),
+    PersonHeight: () => import('@lucide/svelte/icons/person-height'),
+    PersonRunning: () => import('@lucide/svelte/icons/person-running'),
+    PersonSitting: () => import('@lucide/svelte/icons/person-sitting'),
+    PersonSwimming: () => import('@lucide/svelte/icons/person-swimming'),
+    PersonWalking: () => import('@lucide/svelte/icons/person-walking'),
+    PersonWalkingCane: () => import('@lucide/svelte/icons/person-walking-cane'),
+    PersonWalkingStick: () => import('@lucide/svelte/icons/person-walking-stick'),
+    PersonWheelchair: () => import('@lucide/svelte/icons/person-wheelchair'),
+    PersonWheelchairMobility: () => import('@lucide/svelte/icons/person-wheelchair-mobility'),
+    PersonsHoldingHands: () => import('@lucide/svelte/icons/persons-holding-hands'),
     Phi: () => import('@lucide/svelte/icons/phi'),
     PhilippinePeso: () => import('@lucide/svelte/icons/philippine-peso'),
     Phone: () => import('@lucide/svelte/icons/phone'),
@@ -3716,6 +3796,7 @@ export const icons: Partial<Record<LucideIconName, () => Promise<{ default: Comp
     SearchCode: () => import('@lucide/svelte/icons/search-code'),
     SearchExclamationPoint: () => import('@lucide/svelte/icons/search-exclamation-point'),
     SearchSlash: () => import('@lucide/svelte/icons/search-slash'),
+    SearchSparkles: () => import('@lucide/svelte/icons/search-sparkles'),
     SearchX: () => import('@lucide/svelte/icons/search-x'),
     Section: () => import('@lucide/svelte/icons/section'),
     Send: () => import('@lucide/svelte/icons/send'),
@@ -3771,6 +3852,7 @@ export const icons: Partial<Record<LucideIconName, () => Promise<{ default: Comp
     Shrink: () => import('@lucide/svelte/icons/shrink'),
     Shrub: () => import('@lucide/svelte/icons/shrub'),
     Shuffle: () => import('@lucide/svelte/icons/shuffle'),
+    Shuttlecock: () => import('@lucide/svelte/icons/shuttlecock'),
     Sigma: () => import('@lucide/svelte/icons/sigma'),
     Signal: () => import('@lucide/svelte/icons/signal'),
     SignalHigh: () => import('@lucide/svelte/icons/signal-high'),
@@ -3908,6 +3990,7 @@ export const icons: Partial<Record<LucideIconName, () => Promise<{ default: Comp
     SquareLetterY: () => import('@lucide/svelte/icons/square-letter-y'),
     SquareLetterZ: () => import('@lucide/svelte/icons/square-letter-z'),
     SquareLibrary: () => import('@lucide/svelte/icons/square-library'),
+    SquareList: () => import('@lucide/svelte/icons/square-list'),
     SquareMenu: () => import('@lucide/svelte/icons/square-menu'),
     SquareMinus: () => import('@lucide/svelte/icons/square-minus'),
     SquareMousePointer: () => import('@lucide/svelte/icons/square-mouse-pointer'),
@@ -3942,6 +4025,15 @@ export const icons: Partial<Record<LucideIconName, () => Promise<{ default: Comp
     SquareStop: () => import('@lucide/svelte/icons/square-stop'),
     SquareTerminal: () => import('@lucide/svelte/icons/square-terminal'),
     SquareText: () => import('@lucide/svelte/icons/square-text'),
+    SquareTextAlignBottomCenter: () => import('@lucide/svelte/icons/square-text-align-bottom-center'),
+    SquareTextAlignBottomLeft: () => import('@lucide/svelte/icons/square-text-align-bottom-left'),
+    SquareTextAlignBottomRight: () => import('@lucide/svelte/icons/square-text-align-bottom-right'),
+    SquareTextAlignMiddleCenter: () => import('@lucide/svelte/icons/square-text-align-middle-center'),
+    SquareTextAlignMiddleLeft: () => import('@lucide/svelte/icons/square-text-align-middle-left'),
+    SquareTextAlignMiddleRight: () => import('@lucide/svelte/icons/square-text-align-middle-right'),
+    SquareTextAlignTopCenter: () => import('@lucide/svelte/icons/square-text-align-top-center'),
+    SquareTextAlignTopLeft: () => import('@lucide/svelte/icons/square-text-align-top-left'),
+    SquareTextAlignTopRight: () => import('@lucide/svelte/icons/square-text-align-top-right'),
     SquareUser: () => import('@lucide/svelte/icons/square-user'),
     SquareUserRound: () => import('@lucide/svelte/icons/square-user-round'),
     SquareX: () => import('@lucide/svelte/icons/square-x'),
@@ -3952,6 +4044,8 @@ export const icons: Partial<Record<LucideIconName, () => Promise<{ default: Comp
     Squircle: () => import('@lucide/svelte/icons/squircle'),
     SquircleDashed: () => import('@lucide/svelte/icons/squircle-dashed'),
     Squirrel: () => import('@lucide/svelte/icons/squirrel'),
+    StairsArrowDownLeft: () => import('@lucide/svelte/icons/stairs-arrow-down-left'),
+    StairsArrowUpRight: () => import('@lucide/svelte/icons/stairs-arrow-up-right'),
     Stamp: () => import('@lucide/svelte/icons/stamp'),
     Star: () => import('@lucide/svelte/icons/star'),
     StarCheck: () => import('@lucide/svelte/icons/star-check'),
@@ -4008,6 +4102,7 @@ export const icons: Partial<Record<LucideIconName, () => Promise<{ default: Comp
     TableOfContents: () => import('@lucide/svelte/icons/table-of-contents'),
     TableProperties: () => import('@lucide/svelte/icons/table-properties'),
     TableRowsSplit: () => import('@lucide/svelte/icons/table-rows-split'),
+    TableTennis: () => import('@lucide/svelte/icons/table-tennis'),
     Tablet: () => import('@lucide/svelte/icons/tablet'),
     TabletSmartphone: () => import('@lucide/svelte/icons/tablet-smartphone'),
     Tablets: () => import('@lucide/svelte/icons/tablets'),
@@ -4023,6 +4118,7 @@ export const icons: Partial<Record<LucideIconName, () => Promise<{ default: Comp
     Tangent: () => import('@lucide/svelte/icons/tangent'),
     Target: () => import('@lucide/svelte/icons/target'),
     Telescope: () => import('@lucide/svelte/icons/telescope'),
+    TennisBall: () => import('@lucide/svelte/icons/tennis-ball'),
     Tent: () => import('@lucide/svelte/icons/tent'),
     TentTree: () => import('@lucide/svelte/icons/tent-tree'),
     Terminal: () => import('@lucide/svelte/icons/terminal'),
@@ -4121,8 +4217,6 @@ export const icons: Partial<Record<LucideIconName, () => Promise<{ default: Comp
     UndoDot: () => import('@lucide/svelte/icons/undo-dot'),
     Ungroup: () => import('@lucide/svelte/icons/ungroup'),
     University: () => import('@lucide/svelte/icons/university'),
-    Unlink: () => import('@lucide/svelte/icons/unlink'),
-    Unlink2: () => import('@lucide/svelte/icons/unlink-2'),
     Unplug: () => import('@lucide/svelte/icons/unplug'),
     Upload: () => import('@lucide/svelte/icons/upload'),
     Usb: () => import('@lucide/svelte/icons/usb'),
