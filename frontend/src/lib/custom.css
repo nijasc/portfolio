@@ -1,0 +1,9 @@
+@reference "./ktor-svelte/app.css";
+
+.nav-safe {
+    @apply pt-32;
+}
+
+.link:hover {
+    @apply opacity-80 transition-opacity duration-300 ease-in-out transform;
+}
