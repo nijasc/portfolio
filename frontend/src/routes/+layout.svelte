@@ -4,7 +4,6 @@
     import Footer from '#lib/components/Footer.svelte';
     import { m } from '#i18n';
     import { project } from '#lib';
-    import Background from "#lib/components/Background.svelte";
 
     let { children } = $props();
 </script>
@@ -16,4 +15,3 @@
 <Navbar />
 <main>{@render children()}</main>
 <Footer />
-<!--<Background /> -->
