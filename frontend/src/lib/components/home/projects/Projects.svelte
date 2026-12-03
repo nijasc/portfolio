@@ -11,6 +11,7 @@
             websiteUrl: 'https://usehotaru.app/',
             thumbnailUrl: '/projects/hotaru/thumbnail.svg',
             imageUrls: [
+                '/projects/hotaru/0.jpg',
                 '/projects/hotaru/0.png',
                 '/projects/hotaru/1.png',
                 '/projects/hotaru/2.png',
