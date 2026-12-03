@@ -3,24 +3,25 @@
     import '#lib/custom.css';
     import Navbar from '#lib/components/Navbar.svelte';
     import Footer from '#lib/components/Footer.svelte';
-    import {m} from '#i18n';
-    import {project} from '#lib';
-    import Background from "#lib/components/Background.svelte";
+    import { m } from '#i18n';
+    import { project } from '#lib';
+    import Background from '#lib/components/Background.svelte';
+    import NavigationProgress from '#components/NavigationProgress.svelte';
 
-    let {children} = $props();
+    let { children } = $props();
 </script>
 
 <svelte:head>
     <title>{project.author} - {m.portfolio()}</title>
 </svelte:head>
 
-<Navbar/>
+<NavigationProgress />
+<Navbar />
 <main class="w-full flex items-center justify-center">
-    <div class="flex flex-col max-w-3xl">
+    <div class="flex flex-col max-w-5xl">
         {@render children()}
     </div>
 </main>
-<Footer/>
+<Footer />
 
-<Background/>
-
+<Background />

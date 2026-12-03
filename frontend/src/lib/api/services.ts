@@ -1,5 +1,5 @@
 import { ApiError, request, type RequestOptions } from './client.js';
-import type { BlogView, Credentials, CurrentUser, Greeting, NewBlog, Problem, VisitCount } from './types.js';
+import type { BlogView, Credentials, CurrentUser, Greeting, NewBlog, Problem, Project, VisitCount } from './types.js';
 
 /** @see dev/nilsschlegel/Auth.kt */
 export const authLogin = (body: Credentials, options?: RequestOptions) => request<CurrentUser>('POST', '/api/auth/login', { ...options, body, operation: 'auth.login' });
@@ -41,6 +41,14 @@ export const hello = {
     list: helloList,
 };
 
+/** @see dev/nilsschlegel/Application.kt */
+export const tempList = (options?: RequestOptions) => request<Project>('GET', '/api/temp', { ...options, operation: 'temp.list' });
+
+export const temp = {
+    /** @see dev/nilsschlegel/Application.kt */
+    list: tempList,
+};
+
 /** @see dev/nilsschlegel/Database.kt */
 export const visitsCreate = (options?: RequestOptions) => request<VisitCount>('POST', '/api/visits', { ...options, operation: 'visits.create' });
 
@@ -63,7 +71,7 @@ export function isApiError<K extends keyof ApiErrors>(error: unknown, operation:
     return error instanceof ApiError && error.operation === operation && (errorStatuses[operation] ?? []).includes(error.status);
 }
 
-export const api = { auth, blog, hello, visits };
+export const api = { auth, blog, hello, temp, visits };
 
 function bindFetch<T extends object>(target: T, fetch: typeof globalThis.fetch): T {
     const bound: Record<string, unknown> = {};

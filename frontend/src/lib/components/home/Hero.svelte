@@ -1,31 +1,31 @@
 <script lang="ts">
-    import {onMount} from "svelte";
-    import Icon from "#icon";
-    import {icons} from "#lib/ktor-svelte/icons.ts";
+    import { onMount } from 'svelte';
+    import Icon from '#icon';
+    import { icons } from '#lib/ktor-svelte/icons.ts';
 
-    const targetText = "This project was made completely without Artificial Intelligence."
-    let twText: string = $state(targetText.charAt(0))
-    const btnTargetText = "Read why"
-    let twBtnText: string = $state("")
-    let showBtnIcon = $state(false)
+    const targetText = 'This project was made completely without Artificial Intelligence.';
+    let twText: string = $state(targetText.charAt(0));
+    const btnTargetText = 'Read why';
+    let twBtnText: string = $state('');
+    let showBtnIcon = $state(false);
 
     onMount(async () => {
-        await animateTextTypewriter(targetText)
-        await animateTextTypewriter(btnTargetText, true)
-    })
+        await animateTextTypewriter(targetText);
+        await animateTextTypewriter(btnTargetText, true);
+    });
 
     async function animateTextTypewriter(target: string, btn: boolean = false) {
         for (let i = 0; i < target.length; i++) {
-            await sleep(50)
+            await sleep(50);
             if (btn) {
-                twBtnText += target.charAt(i)
+                twBtnText += target.charAt(i);
             } else {
-                twText += target.charAt(i + 1)
+                twText += target.charAt(i + 1);
             }
         }
         if (btn) {
-            await sleep(50)
-            showBtnIcon = true
+            await sleep(50);
+            showBtnIcon = true;
         }
     }
 

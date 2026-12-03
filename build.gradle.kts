@@ -40,6 +40,7 @@ tasks.shadowJar {
 }
 
 svelte {
+    agentsGuide = false
     dev {
         openBrowser = false
         //https = true
@@ -64,6 +65,7 @@ svelte {
             strategy = LocaleStrategy.Cookie
         }
         routes()
+        components()
     }
     utils {
         flyway()

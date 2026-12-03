@@ -128,6 +128,33 @@ export const Problem = {
     }),
 };
 
+export interface Project {
+    name: string;
+    description: string;
+    descriptionLong: string;
+    thumbnailUrl: string;
+    tags: string[];
+    githubUrl?: string | null;
+    websiteUrl?: string | null;
+    imageUrls: string[];
+}
+
+export const Project = {
+    empty: (): Project => ({
+        name: '',
+        description: '',
+        descriptionLong: '',
+        thumbnailUrl: '',
+        tags: [],
+        githubUrl: null,
+        websiteUrl: null,
+        imageUrls: [],
+    }),
+    bounds: {
+        name: { autocomplete: 'name' },
+    },
+};
+
 export interface VisitCount {
     visits: number;
     at: IsoDateTime;

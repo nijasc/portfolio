@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-label="Hotaru mit Diagramm" role="img" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient cx="0.42" cy="0.38" id="chart-belly" r="0.75">
+      <stop offset="0" stop-color="#FFF3C4"/>
+      <stop offset="0.55" stop-color="#FFD25E"/>
+      <stop offset="1" stop-color="#FFB020"/>
+    </radialGradient>
+    <radialGradient cx="0.5" cy="0.5" id="chart-halo" r="0.5">
+      <stop offset="0" stop-color="#FFD25E" stop-opacity="0.42"/>
+      <stop offset="0.6" stop-color="#FFD25E" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#FFD25E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(102 20) scale(0.62)">
+  <g>
+    <circle cx="256" cy="300" fill="url(#chart-halo)" r="210"/>
+    <g fill="#EAE6F7" opacity="1.0">
+      <ellipse cx="150" cy="258" opacity="0.55" rx="78" ry="34" transform="rotate(-28 150 258)"/>
+      <ellipse cx="362" cy="258" opacity="0.55" rx="78" ry="34" transform="rotate(28 362 258)"/>
+      <ellipse cx="158" cy="318" opacity="0.75" rx="60" ry="26" transform="rotate(-58 158 318)"/>
+      <ellipse cx="354" cy="318" opacity="0.75" rx="60" ry="26" transform="rotate(58 354 318)"/>
+    </g>
+    <g>
+      <ellipse cx="234" cy="446" fill="#372D59" rx="11" ry="20"/>
+      <ellipse cx="278" cy="446" fill="#372D59" rx="11" ry="20"/>
+      <ellipse cx="158" cy="342" fill="#463A6E" rx="15" ry="32" transform="rotate(22 158 342)"/>
+      <ellipse cx="354" cy="342" fill="#463A6E" rx="15" ry="32" transform="rotate(-22 354 342)"/>
+      <ellipse cx="256" cy="352" fill="#463A6E" rx="94" ry="92"/>
+      <ellipse cx="256" cy="376" fill="url(#chart-belly)" rx="62" ry="55"/>
+      <ellipse cx="234" cy="352" fill="#FFFFFF" opacity="0.35" rx="18" ry="9"/>
+    </g>
+    <g fill="none" stroke="#463A6E" stroke-linecap="round" stroke-width="8">
+      <path d="M225 96 C210 62 198 50 186 44"/>
+      <circle cx="182" cy="40" fill="#FFD25E" opacity="0.3" r="15" stroke="none"/>
+      <circle cx="182" cy="40" fill="#FFD25E" r="9" stroke="none"/>
+      <path d="M287 96 C302 62 314 50 326 44"/>
+      <circle cx="330" cy="40" fill="#FFD25E" opacity="0.3" r="15" stroke="none"/>
+      <circle cx="330" cy="40" fill="#FFD25E" r="9" stroke="none"/>
+    </g>
+    <g>
+      <circle cx="256" cy="196" fill="#463A6E" r="112"/>
+      <ellipse cx="210" cy="200" fill="#FFF6E0" rx="33" ry="40"/>
+      <circle cx="214" cy="206" fill="#221C3A" r="16"/>
+      <circle cx="220" cy="198" fill="#FFFFFF" r="5.5"/>
+      <circle cx="208" cy="214" fill="#FFFFFF" opacity="0.8" r="2.5"/>
+      <ellipse cx="302" cy="200" fill="#FFF6E0" rx="33" ry="40"/>
+      <circle cx="298" cy="206" fill="#221C3A" r="16"/>
+      <circle cx="304" cy="198" fill="#FFFFFF" r="5.5"/>
+      <circle cx="292" cy="214" fill="#FFFFFF" opacity="0.8" r="2.5"/>
+
+      <ellipse cx="172" cy="242" fill="#F79BB0" opacity="0.8" rx="15" ry="9"/>
+      <ellipse cx="340" cy="242" fill="#F79BB0" opacity="0.8" rx="15" ry="9"/>
+      <path d="M238 250 Q256 264 274 250" fill="none" stroke="#221C3A" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+    </g>
+  </g>
+  </g>
+  <g>
+    <rect fill="#FFF6E0" height="106" rx="10" stroke="#463A6E" stroke-width="10" width="46" x="140" y="382"/><rect fill="#FFF6E0" height="142" rx="10" stroke="#463A6E" stroke-width="10" width="46" x="210" y="346"/><rect fill="#FFF6E0" height="86" rx="10" stroke="#463A6E" stroke-width="10" width="46" x="280" y="402"/><rect fill="#FFD25E" height="166" rx="10" stroke="#463A6E" stroke-width="10" width="46" x="350" y="322"/>
+  </g>
+</svg>

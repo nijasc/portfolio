@@ -40,8 +40,32 @@ fun Application.module() {
         get("/api/hello") {
             call.respond(Greeting("Hello from Ktor"))
         }
+        get("/api/temp") {
+            call.respond(Project(
+                thumbnailUrl = "",
+                name = "",
+                description ="",
+                descriptionLong = "",
+                tags = listOf(),
+                githubUrl = null,
+                websiteUrl = null,
+                imageUrls = emptyList()
+            ))
+        }
         databaseRoutes()
         authRoutes(DatabaseUserStore())
         blogRoutes(BlogService(ExposedBlogRepository()))
     }
 }
+
+@Serializable
+data class Project(
+    val name: String,
+    val description: String,
+    val descriptionLong: String,
+    val thumbnailUrl: String,
+    val tags: List<String>,
+    val githubUrl: String?,
+    val websiteUrl: String?,
+    val imageUrls: List<String>,
+)

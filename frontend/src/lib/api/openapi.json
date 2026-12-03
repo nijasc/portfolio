@@ -170,6 +170,23 @@
                 }
             }
         },
+        "/api/temp": {
+            "get": {
+                "summary": "",
+                "responses": {
+                    "200": {
+                        "description": "",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Project"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
         "/api/visits": {
             "post": {
                 "summary": "",
@@ -199,6 +216,56 @@
                 "properties": {
                     "message": {
                         "type": "string"
+                    }
+                }
+            },
+            "Project": {
+                "type": "object",
+                "title": "Project",
+                "required": [
+                    "name",
+                    "description",
+                    "descriptionLong",
+                    "thumbnailUrl",
+                    "tags",
+                    "imageUrls"
+                ],
+                "properties": {
+                    "name": {
+                        "type": "string"
+                    },
+                    "description": {
+                        "type": "string"
+                    },
+                    "descriptionLong": {
+                        "type": "string"
+                    },
+                    "thumbnailUrl": {
+                        "type": "string"
+                    },
+                    "tags": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    },
+                    "githubUrl": {
+                        "type": [
+                            "string",
+                            "null"
+                        ]
+                    },
+                    "websiteUrl": {
+                        "type": [
+                            "string",
+                            "null"
+                        ]
+                    },
+                    "imageUrls": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
                     }
                 }
             },
