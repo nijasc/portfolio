@@ -1,5 +1,6 @@
 import io.github.nijasc.ktor.svelte.gradle.DaisyTheme
 import io.github.nijasc.ktor.svelte.gradle.LocaleStrategy
+import io.github.nijasc.ktor.svelte.gradle.PackageManager
 import org.jetbrains.gradle.ext.packagePrefix
 import org.jetbrains.gradle.ext.settings
 
@@ -41,6 +42,8 @@ tasks.shadowJar {
 
 svelte {
     agentsGuide = false
+    packageManager = PackageManager.Bun
+    bunVersion = "1.4.5"
     dev {
         openBrowser = false
         //https = true
