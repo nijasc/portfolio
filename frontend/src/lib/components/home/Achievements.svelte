@@ -1,5 +1,5 @@
 <script>
-import Title from "#lib/components/common/Title.svelte";
+    import Title from '#lib/components/common/Title.svelte';
 </script>
 
 <section id="achievements" class="nav-safe">
