@@ -3,9 +3,9 @@
     import { onMount } from 'svelte';
     import Icon from '#icon';
 
-    const targetText = 'This project was made completely without Artificial Intelligence.';
+    const targetText = m.heroThisProjectWasMade();
     let twText: string = $state(targetText.charAt(0));
-    const btnTargetText = 'Read why';
+    const btnTargetText = m.heroReadWhy();
     let twBtnText: string = $state('');
     let showBtnIcon = $state(false);
 

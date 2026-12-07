@@ -13,7 +13,7 @@
             await action(username, password);
             await goto(link('/account'));
         } catch (failure) {
-            error = failure instanceof Error ? failure.message : 'Something went wrong.';
+            error = failure instanceof Error ? failure.message : m.loginSomethingWentWrong();
         }
     }
 </script>
