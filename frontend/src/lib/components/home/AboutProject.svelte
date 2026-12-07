@@ -2,7 +2,7 @@
     import Title from '#lib/components/common/Title.svelte';
 </script>
 
-<section class="w-full flex flex-col space-y-4 nav-safe mb-64" id="about-project">
+<section class="w-full flex flex-col nav-safe" id="about-project">
     <Title index={1}>A hand-written portfolio</Title>
     <div class="flex flex-col">
         <p>

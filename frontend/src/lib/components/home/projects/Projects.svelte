@@ -107,8 +107,8 @@
     ];
 </script>
 
-<section class="flex flex-col space-y-4 nav-safe" id="projects">
-    <Title index={2}>My work</Title>
+<section class="flex flex-col nav-safe" id="projects">
+    <Title index={7}>My work</Title>
     <div class="grid grid-cols-3 gap-4 w-full">
         {#each projects as project (project.name)}
             <div>

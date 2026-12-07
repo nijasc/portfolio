@@ -34,7 +34,7 @@
     }
 </script>
 
-<div class="w-full h-screen flex justify-center items-center">
+<section id="#hero" class="w-full h-screen flex justify-center items-center">
     <div class="flex flex-col justify-center items-center uppercase">
         <span class="text-[12rem] tracking-[3rem]">Welcome</span>
         <span>{twText}</span>
@@ -45,4 +45,4 @@
             {/if}
         </a>
     </div>
-</div>
+</section>

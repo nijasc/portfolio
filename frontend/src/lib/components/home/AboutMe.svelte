@@ -2,8 +2,8 @@
     import Title from '#lib/components/common/Title.svelte';
 </script>
 
-<section id="aboutMe" class="nav-safe">
-    <Title index={2}>Milestones</Title>
+<section id="about-me" class="nav-safe">
+    <Title index={3}>Milestones</Title>
 
     <ul class="timeline timeline-vertical mt-4">
         <li>
