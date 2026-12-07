@@ -4,13 +4,11 @@ import dev.nilsschlegel.blog.adapters.persistence.ExposedBlogRepository
 import dev.nilsschlegel.blog.adapters.web.blogRoutes
 import dev.nilsschlegel.blog.application.BlogService
 import io.github.nijasc.ktor.svelte.Svelte
-import io.ktor.server.application.Application
-import io.ktor.server.application.install
-import io.ktor.server.engine.embeddedServer
-import io.ktor.server.netty.Netty
-import io.ktor.server.response.respond
-import io.ktor.server.routing.get
-import io.ktor.server.routing.routing
+import io.ktor.server.application.*
+import io.ktor.server.engine.*
+import io.ktor.server.netty.*
+import io.ktor.server.response.*
+import io.ktor.server.routing.*
 import kotlinx.serialization.Serializable
 
 @Serializable
