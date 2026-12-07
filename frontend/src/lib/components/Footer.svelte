@@ -24,8 +24,8 @@
             <div class="flex flex-col space-y-2 text-base-content/70">
                 <span class="footer-title">{m.contact()}</span>
                 <span>{project.author}</span>
-                <a class="footer-link" href="tel:{project.authorPhone}">tel: {project.authorPhone}</a>
-                <a class="footer-link" href="mailto:{project.authorEmail}">mail: {project.authorEmail}</a>
+                <a class="footer-link" href="tel:{project.authorPhone}">{m.footerTel({ authorPhone: project.authorPhone })}</a>
+                <a class="footer-link" href="mailto:{project.authorEmail}">{m.footerMail({ authorEmail: project.authorEmail })}</a>
             </div>
             <div class="flex flex-col space-y-2 text-base-content/70">
                 <span class="footer-title">{m.pages()}</span>

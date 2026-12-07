@@ -1,4 +1,5 @@
 <script lang="ts">
+    import { m } from '#i18n';
     import ProjectDetailModal from '#lib/components/home/projects/ProjectDetailModal.svelte';
     import type { Project } from '#api';
     import Title from '#lib/components/common/Title.svelte';
@@ -108,7 +109,7 @@
 </script>
 
 <section class="flex flex-col nav-safe" id="projects">
-    <Title index={7}>My work</Title>
+    <Title index={7}>{m.projectsMyWork()}</Title>
     <div class="grid grid-cols-3 gap-4 w-full">
         {#each projects as project (project.name)}
             <div>

@@ -1,4 +1,5 @@
 <script lang="ts">
+    import { m } from '#i18n';
     import { modal } from '#lib/ktor-svelte/modal.ts';
     import { icons } from '#lib/ktor-svelte/icons.ts';
     import GitHubIcon from '#lib/custom-icons/GitHubIcon.svelte';
@@ -73,16 +74,16 @@
                 {#if project.githubUrl}
                     <a target="_blank" class="btn btn-neutral" href={project.githubUrl}>
                         <GitHubIcon size={16} />
-                        <span>GitHub</span>
+                        <span>{m.projectDetailModalGithub()}</span>
                     </a>
                 {/if}
                 {#if project.websiteUrl}
                     <a target="_blank" class="btn btn-neutral" href={project.websiteUrl}>
                         <Icon size={16} name={icons.Link?.name} />
-                        <span>Visit</span>
+                        <span>{m.projectDetailModalVisit()}</span>
                     </a>
                 {/if}
-                <button class="btn btn-primary" onclick={() => detailModal.close()}>Okay</button>
+                <button class="btn btn-primary" onclick={() => detailModal.close()}>{m.projectDetailModalOkay()}</button>
             </div>
         </div>
     </div>

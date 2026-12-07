@@ -1,4 +1,5 @@
 <script lang="ts">
+    import { m } from '#i18n';
     import { onMount } from 'svelte';
     import Icon from '#icon';
     import { icons } from '#lib/ktor-svelte/icons.ts';
@@ -36,7 +37,7 @@
 
 <section id="#hero" class="w-full h-screen flex justify-center items-center">
     <div class="flex flex-col justify-center items-center uppercase">
-        <span class="text-[12rem] tracking-[3rem]">Welcome</span>
+        <span class="text-[12rem] tracking-[3rem]">{m.heroWelcome()}</span>
         <span>{twText}</span>
         <a href="#about-project" class="flex flex-row space-x-2">
             <span>{twBtnText}</span>

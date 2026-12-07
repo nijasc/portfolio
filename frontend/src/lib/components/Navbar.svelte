@@ -155,7 +155,7 @@
                             <GitHubIcon />
                         </a>
                         <span class="text-base-content/50 text-sm w-full text-center">
-                            Nijasc &copy; {new Date().getFullYear()}
+                            {m.navbarNijasc({ value: new Date().getFullYear() })}
                         </span>
                     {/if}
                 </div>
@@ -164,9 +164,9 @@
                 onclick={iconPressed}
                 class="flex select-none cursor-pointer w-fit flex-row-reverse md:flex-row space-x-6 items-center"
             >
-                <img src={icon} alt="Rubik's cube" class="h-16 w-16 min-w-16" />
+                <img src={icon} alt={m.navbarRubikSCube()} class="h-16 w-16 min-w-16" />
                 {#if navWidth > hidingThreshold && !isMobile}
-                    <span class={['text-xl', !mounted && 'max-md:hidden']}>Nijasc</span>
+                    <span class={['text-xl', !mounted && 'max-md:hidden']}>{m.navbarNijasc2()}</span>
                 {/if}
             </button>
         </div>
