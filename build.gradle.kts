@@ -44,6 +44,7 @@ svelte {
     agentsGuide = false
     packageManager = PackageManager.Bun
     bunVersion = "1.4.5"
+    shortTaskNames = false
     dev {
         openBrowser = false
         // https = true
