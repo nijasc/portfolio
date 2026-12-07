@@ -1,5 +1,5 @@
 import { ApiError, request, type RequestOptions } from './client.js';
-import type { BlogView, Credentials, CurrentUser, Greeting, NewBlog, Problem, Project, VisitCount } from './types.js';
+import type { BlogPost, BlogView, Credentials, CurrentUser, NewBlog, Problem, Project, VisitCount } from './types.js';
 
 /** @see dev/nilsschlegel/Auth.kt */
 export const authLogin = (body: Credentials, options?: RequestOptions) => request<CurrentUser>('POST', '/api/auth/login', { ...options, body, operation: 'auth.login' });
@@ -34,19 +34,19 @@ export const blog = {
 };
 
 /** @see dev/nilsschlegel/Application.kt */
-export const helloList = (options?: RequestOptions) => request<Greeting>('GET', '/api/hello', { ...options, operation: 'hello.list' });
-
-export const hello = {
-    /** @see dev/nilsschlegel/Application.kt */
-    list: helloList,
-};
-
-/** @see dev/nilsschlegel/Application.kt */
 export const tempList = (options?: RequestOptions) => request<Project>('GET', '/api/temp', { ...options, operation: 'temp.list' });
 
 export const temp = {
     /** @see dev/nilsschlegel/Application.kt */
     list: tempList,
+};
+
+/** @see dev/nilsschlegel/Application.kt */
+export const temp2List = (options?: RequestOptions) => request<BlogPost>('GET', '/api/temp2', { ...options, operation: 'temp2.list' });
+
+export const temp2 = {
+    /** @see dev/nilsschlegel/Application.kt */
+    list: temp2List,
 };
 
 /** @see dev/nilsschlegel/Database.kt */
@@ -71,7 +71,7 @@ export function isApiError<K extends keyof ApiErrors>(error: unknown, operation:
     return error instanceof ApiError && error.operation === operation && (errorStatuses[operation] ?? []).includes(error.status);
 }
 
-export const api = { auth, blog, hello, temp, visits };
+export const api = { auth, blog, temp, temp2, visits };
 
 function bindFetch<T extends object>(target: T, fetch: typeof globalThis.fetch): T {
     const bound: Record<string, unknown> = {};

@@ -72,5 +72,15 @@
   "projects-homelab": "Homelab",
   "projects-building-maintaining-and-upgrading": "Building, maintaining and upgrading my own homelab",
   "projects-i-cannot-emphasize-enough": "I cannot emphasize enough on how important i think it is to have as much digital freedom as possible. That's why i have my own little homelab featuring a NAS, Intel NUC and a AI-Server (256GB shared memory). Not only can i host my projects there but it also offers quality of life applications such as Jellyfin. This is a real passion of mine and there is always something to improve or extend. Using Proxmox i have made multiple VMs that i can use for whatever i need them for.",
-  "login-something-went-wrong": "Something went wrong."
+  "login-something-went-wrong": "Something went wrong.",
+  "my-hobbies-what-i": "What i ♥️",
+  "my-hobbies-speedcubing": "Speedcubing",
+  "my-hobbies-during-the-corona-lockdown": "During the corona lockdown i had a lot of time so i started speedcubing, since then it has always been a passion. I'm very keen on learning new algorithms, cube shapes, and improving my solving time.",
+  "my-hobbies-family-friends": "Family & Friends",
+  "my-hobbies-i-m-a-family": "I'm a family person. I have 3 siblings, one brother and two sisters. I enjoy spending time with them. I also like spending time with my friends, bowling, badminton, snowboarding and a lot more are common activities we participate in in our free time. My girlfriend is also a big part of my life and what i life for.",
+  "my-hobbies-sports": "Sports",
+  "my-hobbies-living-a-healthy-life": "Living a healthy life is the key to a happy and long life. Since i've been a child i've done a lot of sport. My favorite sport of all time is Judo, i like the tradition behind it and the way it works. It's an extremely technical sport which is probably why i'm enjoying it so much. I have done it for more than seven years.",
+  "blog-why-ktor-svelte-is": "Why ktor + svelte is the perfect tech-stack",
+  "blog-read-about-why-ktor": "Read about why Ktor + SvelteKit is the perfect combination for almost any project",
+  "blog-i-really-like-to": "I really like to write, check it out!"
 }

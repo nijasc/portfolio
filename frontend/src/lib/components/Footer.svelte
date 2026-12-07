@@ -39,9 +39,9 @@
             </div>
             <div class="flex flex-col space-y-2 text-base-content/70">
                 <span class="footer-title">{m.resources()}</span>
-                <a class="footer-link" href="#">{m.privacyPolicy()}</a>
-                <a class="footer-link" href="#">{m.termsOfService()}</a>
-                <a class="footer-link" href="#">{m.manageCookies()}</a>
+                <a class="footer-link" href={routes.privacy()}>{m.privacyPolicy()}</a>
+                <a class="footer-link" href={routes.terms()}>{m.termsOfService()}</a>
+                <button class="footer-link" type="button">{m.manageCookies()}</button>
             </div>
             <div
                 class="flex flex-row md:pr-0 pr-24 md:space-x-0 space-x-2 md:flex-col space-y-2 justify-center text-base-content/70"

@@ -72,5 +72,15 @@
   "projects-homelab": "Homelab",
   "projects-building-maintaining-and-upgrading": "Mein eigenes Homelab aufbauen, warten und aufrüsten",
   "projects-i-cannot-emphasize-enough": "Ich kann gar nicht genug betonen, wie wichtig es meiner Meinung nach ist, so viel digitale Freiheit wie möglich zu haben. Deshalb habe ich mein eigenes kleines Homelab mit einem NAS, einem Intel NUC und einem KI-Server (256 GB gemeinsamer Speicher). Dort kann ich nicht nur meine Projekte hosten, sondern es bietet auch Anwendungen, die den Alltag angenehmer machen, wie zum Beispiel Jellyfin. Das ist eine echte Leidenschaft von mir, und es gibt immer etwas, das man verbessern oder erweitern kann. Mit Proxmox habe ich mehrere VMs erstellt, die ich für alles Mögliche nutzen kann.",
-  "login-something-went-wrong": "Etwas lief schief."
+  "login-something-went-wrong": "Etwas lief schief.",
+  "my-hobbies-what-i": "Was ich ♥️",
+  "my-hobbies-speedcubing": "Speedcubing",
+  "my-hobbies-during-the-corona-lockdown": "Während des Corona-Lockdowns hatte ich viel Zeit, also habe ich mit Speedcubing angefangen, seitdem ist es meine grosse Leidenschaft. Ich lerne sehr gerne neue Algorithmen und Würfelformen kennen und arbeite daran, meine Lösungszeit zu verbessern.",
+  "my-hobbies-family-friends": "Familie & Freunde",
+  "my-hobbies-i-m-a-family": "Ich bin ein Familienmensch. Ich habe drei Geschwister, einen Bruder und zwei Schwestern. Ich verbringe gerne Zeit mit ihnen. Ausserdem bin ich gerne mit meinen Freunden zusammen: Bowling, Badminton, Snowboarden und vieles mehr gehören zu den Aktivitäten, die wir in unserer Freizeit oft zusammen machen. Meine Freundin spielt ebenfalls eine grosse Rolle in meinem Leben und ist der Grund warum ich jeden Tag Freude habe, aufzustehen.",
+  "my-hobbies-sports": "Sport",
+  "my-hobbies-living-a-healthy-life": "Ein gesundes Leben zu führen ist der Schlüssel zu einem glücklichen und langen Leben. Seit meiner Kindheit treibe ich viel Sport. Mein absoluter Lieblingssport ist Judo, ich mag die Tradition dahinter und wie es funktioniert. Es ist eine äusserst technische Sportart, was wahrscheinlich der Grund dafür ist, dass es mir so viel Spass macht. Ich habe mehr als sieben Jahre Judo gemacht.",
+  "blog-why-ktor-svelte-is": "Why ktor + svelte is the perfect tech-stack",
+  "blog-read-about-why-ktor": "Read about why Ktor + SvelteKit is the perfect combination for almost any project",
+  "blog-i-really-like-to": "Ich mag es, Artikel zu schreiben. Einige findest du hier!"
 }

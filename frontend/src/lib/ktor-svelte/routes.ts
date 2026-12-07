@@ -7,9 +7,12 @@ export const routeIds = {
     home: '/',
     account: '/account',
     blog: '/blog',
+    blogId: '/blog/[id]',
     discussion: '/discussion',
     login: '/login',
-    projects: '/projects'
+    privacy: '/privacy',
+    projects: '/projects',
+    terms: '/terms'
 } as const;
 
 export type RouteName = keyof typeof routeIds;
@@ -138,7 +141,10 @@ export const routes = {
     home: link(routeIds.home),
     account: link(routeIds.account),
     blog: link(routeIds.blog),
+    blogId: link(routeIds.blogId, true),
     discussion: link(routeIds.discussion),
     login: link(routeIds.login),
-    projects: link(routeIds.projects)
+    privacy: link(routeIds.privacy),
+    projects: link(routeIds.projects),
+    terms: link(routeIds.terms)
 };

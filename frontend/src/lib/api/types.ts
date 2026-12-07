@@ -30,6 +30,24 @@ export const IsoDateTime = {
     now: (): IsoDateTime => IsoDateTime.from(new Date()),
 };
 
+export interface BlogPost {
+    id: string;
+    title: string;
+    description: string;
+    thumbnailUrl: string;
+    publishedAt: IsoDateTime;
+}
+
+export const BlogPost = {
+    empty: (): BlogPost => ({
+        id: '',
+        title: '',
+        description: '',
+        thumbnailUrl: '',
+        publishedAt: '' as IsoDateTime,
+    }),
+};
+
 export interface BlogView {
     id: string;
     name: string;
@@ -85,16 +103,6 @@ export const CurrentUser = {
     bounds: {
         username: { autocomplete: 'username' },
     },
-};
-
-export interface Greeting {
-    message: string;
-}
-
-export const Greeting = {
-    empty: (): Greeting => ({
-        message: '',
-    }),
 };
 
 export interface NewBlog {

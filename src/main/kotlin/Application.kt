@@ -12,11 +12,9 @@ import io.ktor.server.response.respond
 import io.ktor.server.routing.get
 import io.ktor.server.routing.routing
 import kotlinx.serialization.Serializable
-
-@Serializable
-data class Greeting(
-    val message: String,
-)
+import kotlin.time.Clock
+import kotlin.time.Instant
+import kotlin.uuid.Uuid
 
 fun main() {
     val port = env("PORT")?.toInt() ?: 8080
@@ -37,9 +35,6 @@ fun Application.module() {
     configureAuth()
 
     routing {
-        get("/api/hello") {
-            call.respond(Greeting("Hello from Ktor"))
-        }
         get("/api/temp") {
             call.respond(
                 Project(
@@ -51,6 +46,17 @@ fun Application.module() {
                     githubUrl = null,
                     websiteUrl = null,
                     imageUrls = emptyList(),
+                ),
+            )
+        }
+        get("/api/temp2") {
+            call.respond(
+                BlogPost(
+                    title = "",
+                    description = "",
+                    publishedAt = Clock.System.now(),
+                    thumbnailUrl = "",
+                    id = Uuid.random()
                 ),
             )
         }
@@ -70,4 +76,13 @@ data class Project(
     val githubUrl: String?,
     val websiteUrl: String?,
     val imageUrls: List<String>,
+)
+
+@Serializable
+data class BlogPost(
+    val id: Uuid,
+    val title: String,
+    val description: String,
+    val thumbnailUrl: String,
+    val publishedAt: Instant
 )
