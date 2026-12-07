@@ -2,7 +2,7 @@
     import { getLocale, locales, m, setLocale } from '#i18n';
     import { project } from '#lib';
     import Icon from '#icon';
-    import { icons, type LucideIconName } from '#lib/ktor-svelte/icons.ts';
+    import { icons } from '#lib/ktor-svelte/icons.ts';
     import { getTheme, setTheme, themes } from '#theme';
     import { routes } from '#routes';
 
@@ -44,17 +44,17 @@
                 class="flex flex-row md:pr-0 pr-24 md:space-x-0 space-x-2 md:flex-col space-y-2 justify-center text-base-content/70"
             >
                 <label class="select md:w-48">
-                    <span class="label"><Icon size={18} name={icons.Languages!!.name as LucideIconName} /></span>
+                    <span class="label"><Icon size={18} name={icons.Languages?.name} /></span>
                     <select bind:value={lang}>
-                        {#each Object.values(locales) as locale}
+                        {#each Object.values(locales) as locale (locale)}
                             <option value={locale}>{locale}</option>
                         {/each}
                     </select>
                 </label>
                 <label class="select md:w-48">
-                    <span class="label"><Icon size={18} name={icons.Paintbrush!!.name as LucideIconName} /></span>
+                    <span class="label"><Icon size={18} name={icons.Paintbrush?.name} /></span>
                     <select bind:value={theme}>
-                        {#each Object.values(themes) as theme}
+                        {#each Object.values(themes) as theme (theme)}
                             <option value={theme}>{theme}</option>
                         {/each}
                     </select>

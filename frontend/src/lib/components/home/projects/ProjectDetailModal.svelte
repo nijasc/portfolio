@@ -42,7 +42,7 @@
         {/if}
         {#if project.websiteUrl}
             <a target="_blank" class="btn btn-neutral btn-sm" href={project.websiteUrl}>
-                <Icon size={16} name={icons.Link!!.name} />
+                <Icon size={16} name={icons.Link?.name} />
             </a>
         {/if}
     </div>
@@ -51,7 +51,7 @@
 <dialog class="modal" use:detailModal.attach>
     <div class="modal-box space-x-4 flex flex-row shadow bg-base-200 h-128 border-base-300 border max-w-3xl w-full">
         <div class="carousel carousel-vertical rounded-box h-full w-full">
-            {#each project.imageUrls as img}
+            {#each project.imageUrls as img (img)}
                 <img
                     class="h-fit carousel-item rounded-box object-fit object-top-left w-full"
                     alt={project.name + ' preview'}
@@ -65,7 +65,7 @@
             <p class="h-full overflow-auto">{project.descriptionLong}</p>
             <div class="grow"></div>
             <div class="flex flex-row justify-end flex-wrap space-x-2 space-y-2">
-                {#each project.tags as badge}
+                {#each project.tags as badge (badge)}
                     <span class="badge badge-primary">{badge}</span>
                 {/each}
             </div>
@@ -78,7 +78,7 @@
                 {/if}
                 {#if project.websiteUrl}
                     <a target="_blank" class="btn btn-neutral" href={project.websiteUrl}>
-                        <Icon size={16} name={icons.Link!!.name} />
+                        <Icon size={16} name={icons.Link?.name} />
                         <span>Visit</span>
                     </a>
                 {/if}

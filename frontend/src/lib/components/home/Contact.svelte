@@ -1,12 +1,15 @@
 <script>
-    import Title from "#lib/components/common/Title.svelte";
-    import Field from "#components/Field.svelte";
+    import Title from '#lib/components/common/Title.svelte';
+    import Field from '#components/Field.svelte';
 </script>
 
 <section id="contact" class="nav-safe">
     <Title index={3}>Get in touch</Title>
     <div class="p-4 mt-4 bg-base-200 rounded-box shadow">
-        <span>Are you interested in getting to know me or my profession? Or are you looking for someone that can help you with digital solutions. Do not hesitate to contact me.</span>
+        <span>
+            Are you interested in getting to know me or my profession? Or are you looking for someone that can help you
+            with digital solutions. Do not hesitate to contact me.
+        </span>
         <Field label="Name" />
         <Field label="E-mail" />
         <Field multiline label="Message" />

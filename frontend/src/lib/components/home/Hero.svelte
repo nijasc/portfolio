@@ -41,7 +41,7 @@
         <a href="#about-project" class="flex flex-row space-x-2">
             <span>{twBtnText}</span>
             {#if showBtnIcon}
-                <Icon class="translate-y-1/3" size={16} name={icons.CornerRightDown!!.name} />
+                <Icon class="translate-y-1/3" size={16} name={icons.CornerRightDown?.name} />
             {/if}
         </a>
     </div>

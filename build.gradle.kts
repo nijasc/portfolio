@@ -46,8 +46,8 @@ svelte {
     bunVersion = "1.4.5"
     dev {
         openBrowser = false
-        //https = true
-        //httpsPort = 8081
+        // https = true
+        // httpsPort = 8081
     }
     libraries {
         fonts("Space Grotesk")

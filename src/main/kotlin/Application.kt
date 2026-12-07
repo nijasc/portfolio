@@ -41,16 +41,18 @@ fun Application.module() {
             call.respond(Greeting("Hello from Ktor"))
         }
         get("/api/temp") {
-            call.respond(Project(
-                thumbnailUrl = "",
-                name = "",
-                description ="",
-                descriptionLong = "",
-                tags = listOf(),
-                githubUrl = null,
-                websiteUrl = null,
-                imageUrls = emptyList()
-            ))
+            call.respond(
+                Project(
+                    thumbnailUrl = "",
+                    name = "",
+                    description = "",
+                    descriptionLong = "",
+                    tags = listOf(),
+                    githubUrl = null,
+                    websiteUrl = null,
+                    imageUrls = emptyList(),
+                ),
+            )
         }
         databaseRoutes()
         authRoutes(DatabaseUserStore())
