@@ -27,7 +27,13 @@
             submit(signIn);
         }}
     >
-        <input class="input w-full" bind:value={username} placeholder={m.loginUsername()} autocomplete="username" required />
+        <input
+            class="input w-full"
+            bind:value={username}
+            placeholder={m.loginUsername()}
+            autocomplete="username"
+            required
+        />
         <input
             class="input w-full"
             bind:value={password}

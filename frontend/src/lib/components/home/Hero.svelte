@@ -2,7 +2,6 @@
     import { m } from '#i18n';
     import { onMount } from 'svelte';
     import Icon from '#icon';
-    import { icons } from '#lib/ktor-svelte/icons.ts';
 
     const targetText = 'This project was made completely without Artificial Intelligence.';
     let twText: string = $state(targetText.charAt(0));
@@ -42,7 +41,7 @@
         <a href="#about-project" class="flex flex-row space-x-2">
             <span>{twBtnText}</span>
             {#if showBtnIcon}
-                <Icon class="translate-y-1/3" size={16} name={icons.CornerRightDown?.name} />
+                <Icon class="translate-y-1/3" size={16} name="CornerRightDown" />
             {/if}
         </a>
     </div>

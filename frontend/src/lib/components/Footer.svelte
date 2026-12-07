@@ -2,7 +2,6 @@
     import { getLocale, locales, m, setLocale } from '#i18n';
     import { project } from '#lib';
     import Icon from '#icon';
-    import { icons } from '#lib/ktor-svelte/icons.ts';
     import { getTheme, setTheme, themes } from '#theme';
     import { routes } from '#routes';
 
@@ -24,8 +23,12 @@
             <div class="flex flex-col space-y-2 text-base-content/70">
                 <span class="footer-title">{m.contact()}</span>
                 <span>{project.author}</span>
-                <a class="footer-link" href="tel:{project.authorPhone}">{m.footerTel({ authorPhone: project.authorPhone })}</a>
-                <a class="footer-link" href="mailto:{project.authorEmail}">{m.footerMail({ authorEmail: project.authorEmail })}</a>
+                <a class="footer-link" href="tel:{project.authorPhone}">
+                    {m.footerTel({ authorPhone: project.authorPhone })}
+                </a>
+                <a class="footer-link" href="mailto:{project.authorEmail}">
+                    {m.footerMail({ authorEmail: project.authorEmail })}
+                </a>
             </div>
             <div class="flex flex-col space-y-2 text-base-content/70">
                 <span class="footer-title">{m.pages()}</span>
@@ -44,7 +47,7 @@
                 class="flex flex-row md:pr-0 pr-24 md:space-x-0 space-x-2 md:flex-col space-y-2 justify-center text-base-content/70"
             >
                 <label class="select md:w-48">
-                    <span class="label"><Icon size={18} name={icons.Languages?.name} /></span>
+                    <span class="label"><Icon size={18} name="Languages" /></span>
                     <select bind:value={lang}>
                         {#each Object.values(locales) as locale (locale)}
                             <option value={locale}>{locale}</option>
@@ -52,7 +55,7 @@
                     </select>
                 </label>
                 <label class="select md:w-48">
-                    <span class="label"><Icon size={18} name={icons.Paintbrush?.name} /></span>
+                    <span class="label"><Icon size={18} name="Paintbrush" /></span>
                     <select bind:value={theme}>
                         {#each Object.values(themes) as theme (theme)}
                             <option value={theme}>{theme}</option>
