@@ -4,8 +4,8 @@
     import Field from '#components/Field.svelte';
 </script>
 
-<section id="contact" class="nav-safe mb-16">
-    <Title index={10}>{m.contactGetInTouch()}</Title>
+<section id="contact" class="nav-safe">
+    <Title index={9}>{m.contactGetInTouch()}</Title>
     <div class="p-4 bg-base-200 rounded-box shadow">
         <span>
             {m.contactAreYouInterestedIn()}

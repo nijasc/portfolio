@@ -21,5 +21,5 @@
 <Achievements />
 <Projects />
 <Blog />
-<Feedback />
 <Contact />
+<Feedback />

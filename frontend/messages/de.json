@@ -26,7 +26,7 @@
   "about-me-end-apprenticeship": "Ende der Ausbildung",
   "about-me-start-military-service": "Start obligatorischer Militärdienst",
   "about-project-a-hand-written-portfolio": "Ein handgeschriebenes Portfolio",
-  "about-project-in-the-modern-day": "In the modern day of age, everyone is using Artificial Intelligence (AI). Including me, i personally use it for almost all parts of my life, studying, programming, designing, planning, ideas and so on. It's a really useful tool to speed up some processes and that's the exact reason i built this portfolio without any kind of AI (chatbot, agent, in-line completion etc...). I feel like a portfolio is a \"showcase\" of myself and my skills, using AI for this would destroy the whole point of it, it's not about \"i can generate a portfolio with AI\", it's about \"this is me, and these are MY ideas\". I would compare it to taking a picture, sure i can generate an image using AI, but would you post it on your Instagram account? probably not, you post YOUR experiences and pictures there because it should show who YOU are.",
+  "about-project-in-the-modern-day": "Heutzutage verwendet nahezu jede Person Künstliche Intelligenz (KI). Ich auch, persönlich verwende ich KI für fast alle Teile meines Lebens, lernen, programmieren, designen, planen, Ideen sammeln und so weiter. Es ist ein ausserordentlich nützliches Werkzeug um Prozesse effizienter zu gestalten, genau das ist der Grund warum ich dieses Portfolio zu 100% ohne irgendeine Art von KI (Chat-Bot, Agent, in-line completion etc...) programmiert habe . Ich denke, ein Portfolio ist eine Repräsentation von sich selbst. Dafür KI zu verwenden würde den Sinn eines Portfolios zerstören, es geht nicht darum, dass ich ein Portfolio generieren kann, es geht darum, meine Ideen so umzusetzen wie ich es machen würde \"das bin ich, das sind meine Ideen, und so setze ich sie um\". Man könnte es mit einem Post auf Instagram vergleichen, dort postet man im Regelfall Bilder, welche man selbst gemacht haben, da sie einen selbst zeigen und beschreiben. Man lädt nicht KI-generierte Inhalte auf dem privaten Profil hoch, das Ziel ist es, authentisch zu bleiben.",
   "about-project-another-important-thing-for": "Another important thing for me is that i'm a developer and i love it. I love coding, i love solving problems. Being a software engineer has never been \"writing code\", it's the art of understanding and solving problems and designing systems around them. It's an art, and you cannot simply \"generate\" it. I've come to the point where i really miss just sitting there, debugging, trying out stuff and developing systems for hours on hours. The feeling of \"i built this\" vs. \"claude please fix make no mistakes\" is something i do not like about the current state of software development.",
   "achievements-achievements": "Erfolge",
   "contact-get-in-touch": "In Kontakt treten",
@@ -49,5 +49,8 @@
   "login-sign-in": "Anmelden",
   "login-username": "Benutzername",
   "login-password": "Passwort",
-  "login-create-account": "Account erstellen"
+  "login-create-account": "Account erstellen",
+  "feedback-have-you-enjoyed-the": "Wie fanden Sie das Erlebnis?",
+  "feedback-write-a-message": "Schreiben Sie eine Nachricht",
+  "feedback-send-feedback": "Feedback schicken"
 }

@@ -49,5 +49,8 @@
   "login-sign-in": "Sign in",
   "login-username": "Username",
   "login-password": "Password",
-  "login-create-account": "Create account"
+  "login-create-account": "Create account",
+  "feedback-have-you-enjoyed-the": "Have you enjoyed the experience?",
+  "feedback-write-a-message": "Write a message...",
+  "feedback-send-feedback": "Send feedback"
 }
