@@ -56,7 +56,7 @@ svelte {
             typography()
         }
         daisyUi {
-            themes(DaisyTheme.ShadcnLight, DaisyTheme.ShadcnDark, DaisyTheme.Winter, DaisyTheme.Forest)
+            themes(DaisyTheme.ShadcnLight, DaisyTheme.ShadcnDark)
             defaultTheme(DaisyTheme.ShadcnLight)
             prefersDark(DaisyTheme.ShadcnDark)
         }

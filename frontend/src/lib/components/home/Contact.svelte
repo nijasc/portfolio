@@ -6,7 +6,7 @@
 
 <section id="contact" class="nav-safe">
     <Title index={9}>{m.contactGetInTouch()}</Title>
-    <div class="p-4 bg-base-200 rounded-box shadow">
+    <div class="p-4 bg-base-200/40 rounded-box border border-base-300 shadow">
         <span>
             {m.contactAreYouInterestedIn()}
         </span>

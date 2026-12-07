@@ -22,7 +22,7 @@
 
 <div
     role="button"
-    class="p-4 h-full shadow bg-base-200 cursor-pointer rounded-box border border-base-300 flex flex-col hover:scale-105 transition-all duration-400"
+    class="p-4 h-full shadow bg-base-200/40 cursor-pointer rounded-box border border-base-300 flex flex-col hover:scale-105 transition-all duration-400"
     onclick={openModal}
 >
     <img
